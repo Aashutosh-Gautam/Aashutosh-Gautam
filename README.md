@@ -1,12 +1,10 @@
-- 👋 Hi, I’m @Aashutosh-Gautam
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: he/him
-- ⚡ Fun fact: ...
+# Hi, I'm Aashutosh Gautam 👋
+BSc CSIT student at Tribhuvan University, Nepal, specializing in Database Management Systems, Core Systems, and C/C++ Development.
 
-<!---
-Aashutosh-Gautam/Aashutosh-Gautam is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### 🛠️ Tech Stack & Tools
+- **Languages:** C, C++, Python (Basic), JavaScript, HTML/CSS
+- **Databases:** MySQL, MariaDB, Relational Schema Design (3NF)
+- **Tools & Environments:** Git & GitHub, Linux (Ubuntu/WSL), VS Code, MSYS2
+
+### 🎯 Core Focus
+Relational Database Architecture, Data Structures & Algorithms, Systems Engineering, and Technical Support.
