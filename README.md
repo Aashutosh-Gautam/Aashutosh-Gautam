@@ -4,8 +4,8 @@ BSc CSIT student at Tribhuvan University, Nepal, specializing in Database Manage
 
 ---
 
-### 📄 Curriculum Vitae
-* **[📥 View / Download My Curriculum Vitae (PDF)](https://github.com/Aashutosh-Gautam/Portfolio/raw/main/Aashutosh_Gautam_CV%20.pdf)**
+### My Portfolio
+* **[📥 View / more about me on my site.](https://aashutoshgautam.com.np/)**
 
 ---
 
