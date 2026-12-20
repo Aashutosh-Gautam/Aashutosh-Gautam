@@ -5,7 +5,7 @@ BSc CSIT student at Tribhuvan University, Nepal, specializing in Database Manage
 ---
 
 ### My Portfolio
-* **[📥 View / more about me on my site.](https://aashutoshgautam.com.np/)**
+* **[More about me on my Portfolio.](https://aashutoshgautam.com.np/)**
 
 ---
 
